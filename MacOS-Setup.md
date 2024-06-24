@@ -40,6 +40,32 @@ source $DOTFILES/sh/main.sh
 
 Restart your terminal.
 
+## Setup `homebrew`
+
+Install `homebrew` as per instructions at https://brew.sh/
+
+## Setup `tmux`
+
+Install tmux
+
+```
+brew install tmux
+```
+
+Setup config
+```
+ln -s $DOTFILES/tmux/tmux.conf ~/.tmux.conf && ln -s $DOTFILES/tmux/tmux.conf.local ~/.tmux.conf.local
+```
+
+### Troubleshooting
+
+If you see a problem using `clear` command related to terminfo. Please install
+the tmux terminfo database.
+
+```
+tic -x $DOTFILES/resources/tmux.terminfo
+```
+
 ## Mos
 
 Install Mos to improve scrolling experience when using external mouse.
