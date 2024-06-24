@@ -18,6 +18,14 @@ cat ~/.ssh/id_ed25519.pub
 git clone git@github.com:punitsoni/dotfiles.git
 ```
 
+## Setup minimal vim config
+
+Quick and sane vim config that works everywhere without any plugins.
+
+```
+ln -s ~/dotfiles/vim/minimal_vimrc_no_plugins ~/.vimrc
+```
+
 ## Setup `zsh`
 
 Create `.zshrc` file in your home directory with following content.
