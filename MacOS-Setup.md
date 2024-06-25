@@ -78,3 +78,7 @@ tic -x $DOTFILES/resources/tmux.terminfo
 
 Install Mos to improve scrolling experience when using external mouse.
 https://mos.caldis.me/
+
+## Misc settings and tips
+
+* Enable "Reduce Motion" in system settings to disable animation when switching apps.
