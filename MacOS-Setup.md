@@ -74,11 +74,12 @@ the tmux terminfo database.
 tic -x $DOTFILES/resources/tmux.terminfo
 ```
 
-## Mos
+## Misc settings and tips
+
+Fix behavior of Home/End keys on external keyboards
+```
+bash macos/fix_home_end_keys.sh
+```
 
 Install Mos to improve scrolling experience when using external mouse.
 https://mos.caldis.me/
-
-## Misc settings and tips
-
-* Enable "Reduce Motion" in system settings to disable animation when switching apps.
