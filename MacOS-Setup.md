@@ -74,12 +74,20 @@ the tmux terminfo database.
 tic -x $DOTFILES/resources/tmux.terminfo
 ```
 
-## Misc settings and tips
-
-Fix behavior of Home/End keys on external keyboards
+### Fix behavior of Home/End keys on external keyboards
 ```
 bash macos/fix_home_end_keys.sh
 ```
 
-Install Mos to improve scrolling experience when using external mouse.
+### Install Mos to improve scrolling experience when using external mouse.
 https://mos.caldis.me/
+
+### Setup Yabai tiling WM
+
+* See yabai wiki for instructions
+
+Auto-enable starting scripting add-on
+
+```
+bash macos/enable_sudo_for_yabai.sh
+```
